@@ -1,0 +1,9 @@
+Machine Learning Introduction
+
+    Machine learning is a subset of artificial intelligence that focuses on algorithms and statistical models
+    that enable computers to perform tasks without explicit programming. It involves training models on data
+    to make predictions or decisions. There are several types of machine learning, including supervised learning,
+    unsupervised learning, and reinforcement learning. Applications of machine learning are widespread,
+    from image and speech recognition to natural language processing and autonomous vehicles. Popular libraries
+    like scikit-learn, TensorFlow, and PyTorch facilitate the development and deployment of machine learning
+    models.
